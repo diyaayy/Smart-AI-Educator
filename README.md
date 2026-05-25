@@ -1,6 +1,6 @@
-# 🎓 Smart AI Educator
+# 🎓 Smart Adaptive Educator
 
-Smart AI Educator is an interactive multi-agent NLP educational platform that helps you learn any topic in your preferred style.  
+Smart Adaptive Educator is an interactive multi-agent NLP educational platform that helps you learn any topic in your preferred style.  
 It combines multiple tutor agents to deliver explanations that are logical, visual, story-based, or quiz-driven.
 
 ---
